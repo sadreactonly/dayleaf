@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "jobId": "feed-example",
+  "paperName": "My Daily Reading",
+  "date": "2026-11-26T09:00:00Z",
+  "editionNumber": 1,
+  "template": "minimalDigest",
+  "outputPath": "feeds.epub",
+  "curation": {
+    "maxArticles": 10,
+    "maxPerSource": 5,
+    "deduplicate": true
+  },
+  "sources": [
+    {
+      "id": "replace-with-your-feed",
+      "url": "https://example.com/feed.xml",
+      "title": "Replace with your feed title",
+      "section": "News",
+      "enabled": true
+    }
+  ]
+}

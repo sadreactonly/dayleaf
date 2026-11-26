@@ -1,0 +1,29 @@
+name: Dart checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        sdk: ['3.10.0', stable]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: ${{ matrix.sdk }}
+      - run: dart pub get
+      - run: dart format --output=none --set-exit-if-changed lib bin test example
+      - run: dart analyze --fatal-infos
+      - run: dart test
+      - run: dart run bin/dayleaf.dart render example/articles.json
+      - run: dart run example/library.dart
+      - run: mkdir -p build
+      - run: dart compile exe bin/dayleaf.dart -o build/dayleaf

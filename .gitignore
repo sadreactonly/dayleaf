@@ -1,0 +1,41 @@
+# Dart caches and generated build/test output.
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+doc/api/
+
+# Generated editions and local job payloads.
+*.epub
+prepared.json
+*.local.json
+local/
+
+# Editor, operating-system, and temporary files.
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+
+# Local environment configuration and signing material.
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+
+# Executables compiled into the repository root.
+/dayleaf
+/dayleaf.exe
+
+# Keep pubspec.lock: this repository distributes a runnable CLI.

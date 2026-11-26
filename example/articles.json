@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "jobId": "offline-example",
+  "paperName": "The Quiet Reader",
+  "date": "2026-11-26T09:00:00Z",
+  "editionNumber": 1,
+  "template": "classicNewspaper",
+  "outputPath": "example.epub",
+  "introduction": "An original, offline sample edition made with Dayleaf.",
+  "articles": [
+    {
+      "title": "A small reading ritual",
+      "sourceTitle": "Dayleaf examples",
+      "section": "Ideas",
+      "author": "Dayleaf contributors",
+      "publishedAt": "2026-11-26T08:00:00Z",
+      "deck": "Make a little space for a complete story.",
+      "contentHtml": "<p>Choose a handful of stories before the day begins. Give each one enough room to make its point, then put the rest of the feed away.</p><h2>Build your own edition</h2><p>A good reading list has a beginning and an end. Sections, a table of contents, and a clear headline turn a collection of articles into something you can finish.</p><blockquote>Read at your own pace.</blockquote>"
+    },
+    {
+      "title": "Notes from the workshop",
+      "sourceTitle": "Dayleaf examples",
+      "section": "Making",
+      "publishedAt": "2026-11-25T12:00:00Z",
+      "contentHtml": "<p>This sample is supplied as HTML in a JSON manifest. No feed, account, API key, image download, or external font is required.</p><ul><li>Write or collect your articles.</li><li>Choose an edition layout.</li><li>Generate an EPUB and open it in your reader.</li></ul><p>Try <em>minimalDigest</em>, <em>magazine</em>, or <em>briefing</em> for a different layout.</p>"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+name: dayleaf
+description: Turn RSS feeds and HTML articles into styled EPUB editions with a pure Dart library and command-line tool.
+version: 0.1.0
+executables:
+  dayleaf: dayleaf
+publish_to: none
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+dependencies:
+  archive: ^4.0.2
+  dio: ^5.8.0
+  html: ^0.15.4
+  image: ^4.3.0
+  intl: ^0.20.2
+  xml: ^6.5.0
+dev_dependencies:
+  test: ^1.25.0
